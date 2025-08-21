@@ -1,0 +1,38 @@
+COLLECTIONS CALLING SCRIPT – SAMPLE
+
+[Introduction]  
+Hello, this is Samantha Figueroa calling on behalf of Telus.  
+May I please confirm if I am speaking with [Client Name]?
+
+[Verification]  
+For security purposes, may I confirm your address or date of birth on file?  
+
+[Main Script]  
+The reason for my call today is regarding your account balance of [$XXX].  
+We noticed that this amount has not yet been received.  
+
+Would you like to make a payment today to bring your account current?  
+
+[If Client Can Pay Today]  
+That’s great! I can help process your payment or guide you through the steps.  
+
+[If Client Cannot Pay Today]  
+I completely understand.  
+May I ask when would be the best time for you to settle the balance?  
+We want to make sure your account remains in good standing.  
+
+[If Dispute About Balance]  
+I understand your concern.  
+I’ll take note of this and escalate it to our Client Relations team for review.  
+
+[If Voicemail]  
+Hello, this is Samantha from Telus.  
+I’m calling regarding your account.  
+Please return our call at [company number] as soon as possible.  
+Thank you.  
+
+[Notes for Agent]  
+- Always verify client identity before discussing account details.  
+- Keep a professional but empathetic tone.  
+- Offer options if client cannot pay immediately.  
+- Document the outcome of every call.  

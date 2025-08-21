@@ -1,0 +1,29 @@
+SALES CALLING SCRIPT – SAMPLE
+
+[Introduction]  
+Hello, this is Samantha Figueroa calling from Telus.  
+May I please speak with [Client Name]?
+
+[If Client is Available]  
+I’m reaching out to connect you with one of our Account Managers  
+who can assist you with [specific product/service].  
+This will only take a few minutes of your time.  
+Would it be okay if I transfer you now?
+
+[If Client Says YES]  
+Perfect! Please hold while I connect you. Thank you.
+
+[If Client Says NO or Not Available]  
+I completely understand.  
+Would you prefer that our Account Manager call you back at a more convenient time?  
+
+[If Voicemail]  
+Hello, this is Samantha from Telus.  
+I tried reaching you today regarding your account.  
+Please return our call at [company number] or we’ll try to reach you again.  
+Thank you and have a great day.
+
+[Notes for Agent]  
+- Speak clearly and professionally.  
+- Confirm name and availability before transferring.  
+- Always thank the client for their time.  
